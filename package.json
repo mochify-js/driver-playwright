@@ -48,7 +48,7 @@
   },
   "devDependencies": {
     "@commitlint/cli": "^21.3.0",
-    "@commitlint/config-conventional": "^21.2.4",
+    "@commitlint/config-conventional": "^21.3.0",
     "@sinonjs/referee-sinon": "^12.0.1",
     "@studio/changes": "^3.0.0",
     "@studio/eslint-config": "^9.0.1",
@@ -57,10 +57,10 @@
     "c8": "^12.0.0",
     "eslint": "^10.17.0",
     "husky": "^9.1.7",
-    "lint-staged": "^17.7.0",
+    "lint-staged": "^17.7.1",
     "mocha": "^12.0.3",
     "prettier": "^3.10.3",
-    "rimraf": "^6.1.5",
+    "rimraf": "^6.1.6",
     "typescript": "^7.1.2"
   },
   "files": [
