@@ -1,5 +1,7 @@
 # Changes
 
+Release notes for newer versions are in [GitHub Releases](https://github.com/mochify-js/driver-playwright/releases).
+
 ## 2.0.0
 
 - [`7437d43`](https://github.com/mochify-js/driver-playwright/commit/7437d43c60c76254c8b8728ce5ff354a6132ee5b)
